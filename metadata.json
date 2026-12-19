@@ -1,0 +1,6 @@
+{
+  "name": "AI Voice Calling POC",
+  "description": "AI voice calling and appointment management workspace powered by Agent Tina AI Voice Agents, Vobiz telephony, Python FastAPI, and Google Cloud Firestore and Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
