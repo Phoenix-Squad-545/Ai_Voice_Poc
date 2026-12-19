@@ -1,0 +1,26 @@
+Contact details,Contact person,Appointment slot,Call summary,Appointment status,Note
+'+917010426335,'-,'-,The agent spoke with a staff member who provided the contact number for the school coordinator instead of scheduling a visit.,callback_requested,The user provided the coordinator's phone number (+91 7010426335) for the agent to contact directly.
+'+917010680759,'-,'-,"The agent called Sunrise Public School to schedule a visit for a Cyber Safety Awareness Program, but the contact person was busy and requested a callback.",callback_requested,The contact person is currently busy and requested a callback tomorrow afternoon.
+'+917010426335,'-,'-,Connected,pending_followup,'-
+'+918610576310,Uday (Coordinator),2026-12-20 · 10:00 AM,"The agent successfully scheduled a 15-minute in-person meeting with the school coordinator, Uday, to discuss a student awareness program.",confirmed,'-
+'+918610576310,'-,'-,"The agent called a number thinking it was a school, but the user clarified that it is actually a college. The agent apologized and ended the call.",not_interested,'-
+relliks.site@gmail.com,'-,'-,"The agent attempted to contact the school, but the call ended without any meaningful interaction or response from the recipient.",not_interested,'-
+'+917010426335,Mr. Balaji (chairperson),2026-12-15 · 10:00 AM,"The agent successfully scheduled an in-person meeting with Mr. Balaji, the Chairperson of Sunrise Public School, to discuss the Cyber Safety Awareness Program.",confirmed,'-
+'+919094594497,Teacher,'-,The agent contacted the school to arrange a student awareness program meeting. The teacher requested a callback after consulting with the Principal.,callback_requested,Call back today at 2:00 PM after the teacher speaks with the Principal.
+'+917010426335,'-,'-,"The agent attempted to introduce a student awareness initiative, but the call ended prematurely due to audio issues and the user becoming unresponsive.",not_interested,'-
+'+917010426335,'-,'-,The user initially agreed to schedule a meeting but then changed their mind and declined to share any information.,not_interested,'-
+'+919094594497,Sunil (Coordinator),2026-12-19 · 7:00 PM,"The agent successfully scheduled an appointment with the school coordinator, Sunil, for a student awareness program.",confirmed,'-
+'+917358021638,'-,2026-12-18 · 2:00 PM,The agent successfully scheduled an appointment with SK International School to discuss a Health and Fitness Awareness Program.,confirmed,'-
+'+917010426335,Mr. ABC (coordinator),2026-12-15 · 12:00 PM,The agent successfully scheduled a 15-minute meeting with the school coordinator to discuss a student awareness program.,confirmed,'-
+'+917010426335,Mr. Arun (Principal),2026-12-15 · 12:00 PM,"The agent successfully scheduled a 15-minute in-person meeting with Mr. Arun, the Principal, for a student awareness program.",confirmed,'-
+'+917010426335,Prem (Board Member),2026-12-12 · 3:00 PM,"The agent successfully scheduled a 15-minute in-person meeting with Prem, a board member, for a student awareness program.",confirmed,'-
+'+918610576310,Premkumar,'-,"The agent called a wrong number but spoke with Premkumar, who provided the contact number for the Principal's coordinator, Uday.",not_interested,'-
+'+919094594497,Krishna (Principal),2026-12-19 · 7 PM,"The agent successfully scheduled an appointment with the school Principal, Mr. Krishna, for a student awareness program.",confirmed,'-
+'+919094594497,Brem (Principal),2024-12-25 · 10:00 AM,The agent successfully scheduled an appointment with the school Principal to discuss a student awareness program.,confirmed,'-
+'+919884589859,'-,'-,Connected,pending_followup,'-
+'+919094594497,'-,'-,"The agent called to schedule a student awareness program meeting, but the user expressed that they were not interested.",not_interested,'-
+'+917358021638,Kiran Kumar (Coordinator),2026-12-20 · 11:00 AM,"The agent spoke with the coordinator, Kiran Kumar, and scheduled an in-person meeting to discuss a student awareness program.",confirmed,'-
+'+917010426335,Sundar (Chairperson),2026-12-14 · 11:00 AM,The agent successfully scheduled an in-person meeting with Sundar to discuss the Cyber Safety Awareness Program.,confirmed,'-
+'+919094594497,Krishna (Teacher),2016-12-17 · 2:00 PM,"The agent spoke with Mr. Krishna, a teacher, and scheduled a meeting with the Principal for a student awareness program.",confirmed,'-
+'+918610576310,'-,'-,"The agent attempted to schedule an in-person meeting for a Health and Fitness Awareness Program, but the user declined after asking for the organization's name multiple times.",not_interested,'-
+'+919094594497,'-,'-,"The agent called to schedule an awareness program visit, but the user stated they were busy and ultimately not interested.",not_interested,'-
