@@ -69,6 +69,8 @@ export function AppointmentsView({
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
+
+  
   const counts = useMemo(() => {
     const map: Record<string, number> = {all: appointments.length};
     for (const appt of appointments) {
